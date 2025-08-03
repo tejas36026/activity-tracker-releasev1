@@ -1,0 +1,14 @@
+version: 1.0.1
+files:
+  - url: Activity-Tracker-Web-Setup-1.0.1.exe
+    sha512: fB/BSrnlG9B6tNjHEAB9I7aVQJcfsEcFLMJtOJE4cAKaEMK0c2qBVQqMowHHwoq8gTem52xhnPF1Z0i8lba1gA==
+path: Activity-Tracker-Web-Setup-1.0.1.exe
+sha512: fB/BSrnlG9B6tNjHEAB9I7aVQJcfsEcFLMJtOJE4cAKaEMK0c2qBVQqMowHHwoq8gTem52xhnPF1Z0i8lba1gA==
+packages:
+  x64:
+    size: 77324899
+    sha512: mAljKtls5MEE9P/39xnp8L1UllATDR2Be52b8VAXROPt6h45D4yVw8QuhZzfvzVU5Hlf/y6rUJnotcGTxOe/pw==
+    blockMapSize: 81811
+    path: activity-tracker-1.0.1-x64.nsis.7z
+    file: activity-tracker-1.0.1-x64.nsis.7z
+releaseDate: '2025-08-03T19:49:44.885Z'
